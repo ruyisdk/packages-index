@@ -9,7 +9,7 @@ upstream_version = "v2.8.1"
 name = "br2image-v2.8.1-a210_evb.tar.gz"
 size = 184418002
 urls = [
-  "https://developer.zhcomputing.com/downloads/release/zhihesdk/v2.8.1/br2image-v2.8.1-a210_evb.tar.gz",
+  "mirror://zhihe/downloads/release/zhihesdk/v2.8.1/br2image-v2.8.1-a210_evb.tar.gz",
 ]
 restrict = ["mirror"]
 

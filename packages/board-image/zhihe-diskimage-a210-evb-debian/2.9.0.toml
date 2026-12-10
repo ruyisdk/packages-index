@@ -9,7 +9,7 @@ upstream_version = "v2.9.0"
 name = "diskimage_v2.9.0_a210-evb-release_desktop_debian_public.tar.gz"
 size = 774269211
 urls = [
-  "https://developer.zhcomputing.com/downloads/release/zhihesdk/v2.9.0/diskimage_v2.9.0_a210-evb-release_desktop_debian_public.tar.gz",
+  "mirror://zhihe/downloads/release/zhihesdk/v2.9.0/diskimage_v2.9.0_a210-evb-release_desktop_debian_public.tar.gz",
 ]
 restrict = ["mirror"]
 

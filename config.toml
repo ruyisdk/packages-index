@@ -90,3 +90,10 @@ id = "ubuntu-old-releases"
 urls = [
   "https://old-releases.ubuntu.com/",
 ]
+
+[[mirrors]]
+id = "zhihe"
+urls = [
+  "https://developer.zhcomputing.com/",
+  "http://developer.zhcomputing.com/",
+]
