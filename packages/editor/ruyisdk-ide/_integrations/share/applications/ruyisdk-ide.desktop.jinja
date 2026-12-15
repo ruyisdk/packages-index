@@ -1,0 +1,18 @@
+[Desktop Entry]
+Name=RuyiSDK IDE
+Comment=RuyiSDK IDE -- RuyiSDK
+GenericName=Text Editor
+Exec="{{ path('bin/ruyisdk-ide') }}" %F
+Icon=ruyisdk-ide
+Type=Application
+StartupNotify=true
+StartupWMClass=ruyisdk-ide
+Categories=TextEditor;Development;IDE;
+MimeType=text/plain;inode/directory;application/x-ruyisdk-ide-workspace;
+Actions=new-empty-window;
+Keywords=vscode;
+
+[Desktop Action new-empty-window]
+Name=New Empty Window
+Exec="{{ path('bin/ruyisdk-ide') }}" --new-window %F
+Icon=ruyisdk-ide
