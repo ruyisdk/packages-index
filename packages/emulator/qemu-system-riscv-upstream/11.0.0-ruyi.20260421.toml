@@ -4,6 +4,24 @@ format = "v1"
 desc = "RuyiSDK QEMU System Emulator Build (Upstream 11.0.0, built by RuyiSDK)"
 vendor = { name = "RuyiSDK", eula = "" }
 
+[[metadata.integrations]]
+id = "qemu-desktop"
+kind = "launcher"
+
+[metadata.integrations.params]
+icons = [
+  "share/icons/hicolor/scalable/apps/qemu.svg",
+  "share/icons/hicolor/512x512/apps/qemu.png",
+  "share/icons/hicolor/256x256/apps/qemu.png",
+  "share/icons/hicolor/128x128/apps/qemu.png",
+  "share/icons/hicolor/64x64/apps/qemu.png",
+  "share/icons/hicolor/48x48/apps/qemu.png",
+  "share/icons/hicolor/32x32/apps/qemu.png",
+  "share/icons/hicolor/24x24/apps/qemu.png",
+  "share/icons/hicolor/16x16/apps/qemu.png",
+]
+path = "share/applications/ruyisdk-qemu-system-riscv-upstream.desktop.jinja"
+
 [[distfiles]]
 name = "qemu-system-riscv-upstream-11.0.0.ruyi-20260421.amd64.tar.zst"
 size = 95720659
