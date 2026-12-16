@@ -7,7 +7,7 @@ upstream_version = "Duo-V1.1.2"
 
 [[distfiles]]
 name = "milkv-duo256m-sd-v1.1.2-2024-0801.img.zip"
-size = 81191387
+size = 81258579
 urls = [
   "https://github.com/milkv-duo/duo-buildroot-sdk/releases/download/Duo-V1.1.2/milkv-duo256m-sd-v1.1.2-2024-0801.img.zip",
 ]
