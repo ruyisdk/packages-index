@@ -27,6 +27,7 @@ size = 268069166
 urls = [
   "https://mirror.iscas.ac.cn/ruyisdk/ide/0.1.0/ruyisdk-ide-linux-arm64-0.1.0.tar.gz",
 ]
+restrict = ["mirror"]
 
 [distfiles.checksums]
 sha256 = "956d87175319ebca923eb8c8674374e4f6bdf80d889137613afc7300d0b950e9"
@@ -38,6 +39,7 @@ size = 270083290
 urls = [
   "https://mirror.iscas.ac.cn/ruyisdk/ide/0.1.0/ruyisdk-ide-linux-riscv64-0.1.0.tar.gz",
 ]
+restrict = ["mirror"]
 
 [distfiles.checksums]
 sha256 = "cd3ead73ea763bad4618cee397477ef5e6ed7324d5d6d63c1fa59110212d9208"
@@ -49,6 +51,7 @@ size = 273795277
 urls = [
   "https://mirror.iscas.ac.cn/ruyisdk/ide/0.1.0/ruyisdk-ide-linux-x64-0.1.0.tar.gz",
 ]
+restrict = ["mirror"]
 
 [distfiles.checksums]
 sha256 = "45fde4e07ca1f85965c5a47e096c18e2602d51a7c4d3a8d8c621fa9c34051f42"
