@@ -1,0 +1,30 @@
+format = "v1"
+
+[metadata]
+desc = "Armbian Minimal 26.11.0-trunk.178 image for SpaceMiT Muse Pi Pro"
+vendor = { name = "Armbian", eula = "" }
+upstream_version = "26.11.0-trunk.178"
+
+[[distfiles]]
+name = "Armbian_26.11.0-trunk.178_Musepipro_trixie_current_6.18.70_minimal.img.xz"
+size = 381113636
+urls = [
+  "mirror://armbian-archive/cache/os/26.11.0-trunk.178/Armbian_26.11.0-trunk.178_Musepipro_trixie_current_6.18.70_minimal.img.xz",
+  "https://github.com/armbian/ci/releases/download/26.11.0-trunk.178/Armbian_26.11.0-trunk.178_Musepipro_trixie_current_6.18.70_minimal.img.xz",
+]
+restrict = ["mirror"]
+
+[distfiles.checksums]
+sha256 = "85e18f7b7de00b4534a38f0c1e2eccd3e841603f34ab66fc6164c6d3db9b0441"
+sha512 = "489e82ad474566dda44692e0c6b848ec7d597d0c3bd7500d1c7af6d722745e3a03fc0661125dc0d87967092fb97ed8e5309c5deed4d6b99f9da3ef7f09be12f0"
+
+[blob]
+distfiles = [
+  "Armbian_26.11.0-trunk.178_Musepipro_trixie_current_6.18.70_minimal.img.xz",
+]
+
+[provisionable]
+strategy = "dd-v1"
+
+[provisionable.partition_map]
+disk = "Armbian_26.11.0-trunk.178_Musepipro_trixie_current_6.18.70_minimal.img"
