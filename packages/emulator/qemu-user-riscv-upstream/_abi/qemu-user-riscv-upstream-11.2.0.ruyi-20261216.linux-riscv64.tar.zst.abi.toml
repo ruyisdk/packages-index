@@ -1,0 +1,43 @@
+[summary]
+e_machines = [243]
+needed = []
+elf_count = 2
+file_count = 2
+excluded_count = 0
+
+[summary.parsed_attrs_rollup]
+243 = {isa_strings = ["rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0"]}
+
+[[record]]
+paths = ["qemu-user-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-riscv64"]
+sha256 = "5cd4665265ae93d97fd7b9b201f209beb39894669851943c261b9870bc8467eb"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = false
+soname = ""
+needed = []
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["qemu-user-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-riscv32"]
+sha256 = "beead02e8e40b8dd095c048ba206391059da15b5a467bf9cc038f67186793fce"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = false
+soname = ""
+needed = []
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false

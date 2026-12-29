@@ -1,0 +1,43 @@
+[summary]
+e_machines = [62]
+needed = []
+elf_count = 2
+file_count = 2
+excluded_count = 0
+
+[summary.parsed_attrs_rollup]
+62 = {isa_level = "v1", isa_levels = ["v1"]}
+
+[[record]]
+paths = ["qemu-user-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-riscv64"]
+sha256 = "cd0e6e5c39d767ed12aad79d021ae1051a2cfc07cb4ab94e267edc43a07f26d2"
+e_machine = 62
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = ""
+needed = []
+parsed_attrs = {isa_level = "v1"}
+
+[[record.gnu_properties]]
+pr_type = 3221258242
+data_hex = "01000000"
+truncated = false
+
+[[record]]
+paths = ["qemu-user-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-riscv32"]
+sha256 = "e7577da49190c3a02ca3e95c803332e5685bf69d8e694ae5bb2a6e4081b211db"
+e_machine = 62
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = ""
+needed = []
+parsed_attrs = {isa_level = "v1"}
+
+[[record.gnu_properties]]
+pr_type = 3221258242
+data_hex = "01000000"
+truncated = false
