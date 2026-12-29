@@ -1,0 +1,565 @@
+[summary]
+e_machines = [243]
+needed = ["ld-linux-riscv64-lp64d.so.1", "libSDL2-2.0.so.0", "libX11.so.6", "libaio.so.1t64", "libasound.so.2", "libbz2.so.1.0", "libc.so.6", "libcairo.so.2", "libcap-ng.so.0", "libfdt.so.1", "libfuse3.so.3", "libgdk-3.so.0", "libgdk_pixbuf-2.0.so.0", "libgio-2.0.so.0", "libglib-2.0.so.0", "libgmodule-2.0.so.0", "libgobject-2.0.so.0", "libgtk-3.so.0", "libjack.so.0", "libm.so.6", "libncursesw.so.6", "libnuma.so.1", "libpipewire-0.3.so.0", "libpixman-1.so.0", "libpng16.so.16", "libpulse.so.0", "libseccomp.so.2", "libslirp.so.0", "libsnappy.so.1", "libsndio.so.7", "libspice-server.so.1", "libtinfo.so.6", "liburing.so.2", "libusb-1.0.so.0", "libusbredirparser.so.1", "libvte-2.91.so.0", "libz.so.1", "libzstd.so.1"]
+elf_count = 10
+file_count = 11
+excluded_count = 131
+
+[summary.well_known_maxima]
+GLIBC = "2.38"
+ZLIB = "1.2.0"
+
+[summary.parsed_attrs_rollup]
+243 = {isa_strings = ["rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0"]}
+
+[[summary.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[summary.version_needs]]
+soname = "libaio.so.1t64"
+versions = ["LIBAIO_0.1", "LIBAIO_0.4"]
+
+[[summary.version_needs]]
+soname = "libasound.so.2"
+versions = ["ALSA_0.9", "ALSA_0.9.0rc4"]
+
+[[summary.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.28", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[summary.version_needs]]
+soname = "libfdt.so.1"
+versions = ["LIBFDT_1.2"]
+
+[[summary.version_needs]]
+soname = "libfuse3.so.3"
+versions = ["FUSE_3.0"]
+
+[[summary.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[summary.version_needs]]
+soname = "libncursesw.so.6"
+versions = ["NCURSESW6_5.1.20000708", "NCURSESW6_5.3.20021019", "NCURSESW6_5.7.20081102"]
+
+[[summary.version_needs]]
+soname = "libnuma.so.1"
+versions = ["libnuma_1.1", "libnuma_1.2", "libnuma_1.3", "libnuma_1.6"]
+
+[[summary.version_needs]]
+soname = "libpng16.so.16"
+versions = ["PNG16_0"]
+
+[[summary.version_needs]]
+soname = "libpulse.so.0"
+versions = ["PULSE_0"]
+
+[[summary.version_needs]]
+soname = "libslirp.so.0"
+versions = ["SLIRP_4.0", "SLIRP_4.1", "SLIRP_4.5", "SLIRP_4.7"]
+
+[[summary.version_needs]]
+soname = "libspice-server.so.1"
+versions = ["SPICE_SERVER_0.10.0", "SPICE_SERVER_0.10.1", "SPICE_SERVER_0.10.2", "SPICE_SERVER_0.10.3", "SPICE_SERVER_0.11.2", "SPICE_SERVER_0.12.2", "SPICE_SERVER_0.12.4", "SPICE_SERVER_0.12.5", "SPICE_SERVER_0.14.2", "SPICE_SERVER_0.6.0", "SPICE_SERVER_0.8.1", "SPICE_SERVER_0.8.2", "SPICE_SERVER_0.8.3"]
+
+[[summary.version_needs]]
+soname = "libtinfo.so.6"
+versions = ["NCURSES6_TINFO_5.0.19991023"]
+
+[[summary.version_needs]]
+soname = "liburing.so.2"
+versions = ["LIBURING_2.0", "LIBURING_2.3"]
+
+[[summary.version_needs]]
+soname = "libusbredirparser.so.1"
+versions = ["USBREDIRPARSER_0.8.0"]
+
+[[summary.version_needs]]
+soname = "libz.so.1"
+versions = ["ZLIB_1.2.0"]
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/libexec/qemu-bridge-helper"]
+sha256 = "0f04e2f9026f8fb0589c6da9defd6ad6cd7ea5d7cbe6577289f4ff19c474829b"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libcap-ng.so.0", "libglib-2.0.so.0", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-nbd"]
+sha256 = "1fb539b6af0d49aeb648a2c859424c038eb5e7c8282fafb3f5673e9364a31c48"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libfuse3.so.3", "libzstd.so.1", "libz.so.1", "libaio.so.1t64", "liburing.so.2", "libglib-2.0.so.0", "libbz2.so.1.0", "libnuma.so.1", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libaio.so.1t64"
+versions = ["LIBAIO_0.1", "LIBAIO_0.4"]
+
+[[record.version_needs]]
+soname = "libfuse3.so.3"
+versions = ["FUSE_3.0"]
+
+[[record.version_needs]]
+soname = "libnuma.so.1"
+versions = ["libnuma_1.2", "libnuma_1.3"]
+
+[[record.version_needs]]
+soname = "liburing.so.2"
+versions = ["LIBURING_2.0", "LIBURING_2.3"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.28", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-ga"]
+sha256 = "34f3378b083af7e4f135228a668ef098d8f807220d1864eaa9bc3da5d37acf91"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libnuma.so.1", "liburing.so.2", "libglib-2.0.so.0", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libnuma.so.1"
+versions = ["libnuma_1.2", "libnuma_1.3"]
+
+[[record.version_needs]]
+soname = "liburing.so.2"
+versions = ["LIBURING_2.0", "LIBURING_2.3"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.28", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-io"]
+sha256 = "3f3aba802c2a7c9a0683f0f0d8aa0e8c56933e3ccba665b1e860da875c8fb4f8"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libzstd.so.1", "libz.so.1", "libaio.so.1t64", "liburing.so.2", "libglib-2.0.so.0", "libbz2.so.1.0", "libnuma.so.1", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libaio.so.1t64"
+versions = ["LIBAIO_0.1", "LIBAIO_0.4"]
+
+[[record.version_needs]]
+soname = "libnuma.so.1"
+versions = ["libnuma_1.2", "libnuma_1.3"]
+
+[[record.version_needs]]
+soname = "liburing.so.2"
+versions = ["LIBURING_2.0", "LIBURING_2.3"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.28", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-edid"]
+sha256 = "5f19619638e494e5a536613f7c1587f19af3595d45f0744e461d6fe9058c8040"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libglib-2.0.so.0", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-pr-helper"]
+sha256 = "65d2fc973e6b09a1537b1517863aca9f90046b88038f1b166fe3e74291642418"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libcap-ng.so.0", "libnuma.so.1", "liburing.so.2", "libglib-2.0.so.0", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libnuma.so.1"
+versions = ["libnuma_1.2", "libnuma_1.3"]
+
+[[record.version_needs]]
+soname = "liburing.so.2"
+versions = ["LIBURING_2.0", "LIBURING_2.3"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.28", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-img"]
+sha256 = "87a20fbbc7e81f8040829ab80e3bf266f18e998a140065681eb8d09d9d768b1d"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libzstd.so.1", "libz.so.1", "libaio.so.1t64", "liburing.so.2", "libglib-2.0.so.0", "libbz2.so.1.0", "libnuma.so.1", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libaio.so.1t64"
+versions = ["LIBAIO_0.1", "LIBAIO_0.4"]
+
+[[record.version_needs]]
+soname = "libnuma.so.1"
+versions = ["libnuma_1.2", "libnuma_1.3"]
+
+[[record.version_needs]]
+soname = "liburing.so.2"
+versions = ["LIBURING_2.0", "LIBURING_2.3"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.28", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-system-riscv64"]
+sha256 = "b9d6e4ad5082c9b9ef7318892c506efb737503960275efde57762d28c389b64f"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libpng16.so.16", "libpixman-1.so.0", "libz.so.1", "libsnappy.so.1", "libnuma.so.1", "libgio-2.0.so.0", "libgobject-2.0.so.0", "libglib-2.0.so.0", "libspice-server.so.1", "libzstd.so.1", "libslirp.so.0", "libSDL2-2.0.so.0", "libseccomp.so.2", "libfdt.so.1", "libncursesw.so.6", "libtinfo.so.6", "libgmodule-2.0.so.0", "libgtk-3.so.0", "libgdk-3.so.0", "libcairo.so.2", "libgdk_pixbuf-2.0.so.0", "libvte-2.91.so.0", "libX11.so.6", "libusbredirparser.so.1", "libusb-1.0.so.0", "libfuse3.so.3", "libaio.so.1t64", "liburing.so.2", "libbz2.so.1.0", "libasound.so.2", "libpulse.so.0", "libjack.so.0", "libsndio.so.7", "libpipewire-0.3.so.0", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libz.so.1"
+versions = ["ZLIB_1.2.0"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libfuse3.so.3"
+versions = ["FUSE_3.0"]
+
+[[record.version_needs]]
+soname = "liburing.so.2"
+versions = ["LIBURING_2.0", "LIBURING_2.3"]
+
+[[record.version_needs]]
+soname = "libnuma.so.1"
+versions = ["libnuma_1.1", "libnuma_1.2", "libnuma_1.3", "libnuma_1.6"]
+
+[[record.version_needs]]
+soname = "libtinfo.so.6"
+versions = ["NCURSES6_TINFO_5.0.19991023"]
+
+[[record.version_needs]]
+soname = "libusbredirparser.so.1"
+versions = ["USBREDIRPARSER_0.8.0"]
+
+[[record.version_needs]]
+soname = "libncursesw.so.6"
+versions = ["NCURSESW6_5.1.20000708", "NCURSESW6_5.3.20021019", "NCURSESW6_5.7.20081102"]
+
+[[record.version_needs]]
+soname = "libslirp.so.0"
+versions = ["SLIRP_4.0", "SLIRP_4.1", "SLIRP_4.5", "SLIRP_4.7"]
+
+[[record.version_needs]]
+soname = "libpulse.so.0"
+versions = ["PULSE_0"]
+
+[[record.version_needs]]
+soname = "libaio.so.1t64"
+versions = ["LIBAIO_0.1", "LIBAIO_0.4"]
+
+[[record.version_needs]]
+soname = "libasound.so.2"
+versions = ["ALSA_0.9", "ALSA_0.9.0rc4"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libpng16.so.16"
+versions = ["PNG16_0"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.28", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.version_needs]]
+soname = "libfdt.so.1"
+versions = ["LIBFDT_1.2"]
+
+[[record.version_needs]]
+soname = "libspice-server.so.1"
+versions = ["SPICE_SERVER_0.10.0", "SPICE_SERVER_0.10.1", "SPICE_SERVER_0.10.2", "SPICE_SERVER_0.10.3", "SPICE_SERVER_0.11.2", "SPICE_SERVER_0.12.2", "SPICE_SERVER_0.12.4", "SPICE_SERVER_0.12.5", "SPICE_SERVER_0.14.2", "SPICE_SERVER_0.6.0", "SPICE_SERVER_0.8.1", "SPICE_SERVER_0.8.2", "SPICE_SERVER_0.8.3"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-storage-daemon"]
+sha256 = "e01b7ca35a66eb12f5ed0675a180aefb6d8ea3d534bab24579b6612b22fda0d4"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libfuse3.so.3", "libzstd.so.1", "libz.so.1", "libaio.so.1t64", "liburing.so.2", "libglib-2.0.so.0", "libbz2.so.1.0", "libnuma.so.1", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libaio.so.1t64"
+versions = ["LIBAIO_0.1", "LIBAIO_0.4"]
+
+[[record.version_needs]]
+soname = "libfuse3.so.3"
+versions = ["FUSE_3.0"]
+
+[[record.version_needs]]
+soname = "libnuma.so.1"
+versions = ["libnuma_1.2", "libnuma_1.3"]
+
+[[record.version_needs]]
+soname = "liburing.so.2"
+versions = ["LIBURING_2.0", "LIBURING_2.3"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.28", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["qemu-system-riscv-upstream-11.2.0.ruyi-20261216/bin/qemu-system-riscv32"]
+sha256 = "e73b5fa66b6ebb6921d3ff4536c34a66e46f9fbef3b19a8d72a6056b6663e36f"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libpng16.so.16", "libpixman-1.so.0", "libz.so.1", "libsnappy.so.1", "libnuma.so.1", "libgio-2.0.so.0", "libgobject-2.0.so.0", "libglib-2.0.so.0", "libspice-server.so.1", "libzstd.so.1", "libslirp.so.0", "libSDL2-2.0.so.0", "libseccomp.so.2", "libfdt.so.1", "libncursesw.so.6", "libtinfo.so.6", "libgmodule-2.0.so.0", "libgtk-3.so.0", "libgdk-3.so.0", "libcairo.so.2", "libgdk_pixbuf-2.0.so.0", "libvte-2.91.so.0", "libX11.so.6", "libusbredirparser.so.1", "libusb-1.0.so.0", "libfuse3.so.3", "libaio.so.1t64", "liburing.so.2", "libbz2.so.1.0", "libasound.so.2", "libpulse.so.0", "libjack.so.0", "libsndio.so.7", "libpipewire-0.3.so.0", "libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libz.so.1"
+versions = ["ZLIB_1.2.0"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libfuse3.so.3"
+versions = ["FUSE_3.0"]
+
+[[record.version_needs]]
+soname = "liburing.so.2"
+versions = ["LIBURING_2.0", "LIBURING_2.3"]
+
+[[record.version_needs]]
+soname = "libnuma.so.1"
+versions = ["libnuma_1.1", "libnuma_1.2", "libnuma_1.3", "libnuma_1.6"]
+
+[[record.version_needs]]
+soname = "libtinfo.so.6"
+versions = ["NCURSES6_TINFO_5.0.19991023"]
+
+[[record.version_needs]]
+soname = "libusbredirparser.so.1"
+versions = ["USBREDIRPARSER_0.8.0"]
+
+[[record.version_needs]]
+soname = "libncursesw.so.6"
+versions = ["NCURSESW6_5.1.20000708", "NCURSESW6_5.3.20021019", "NCURSESW6_5.7.20081102"]
+
+[[record.version_needs]]
+soname = "libslirp.so.0"
+versions = ["SLIRP_4.0", "SLIRP_4.1", "SLIRP_4.5", "SLIRP_4.7"]
+
+[[record.version_needs]]
+soname = "libpulse.so.0"
+versions = ["PULSE_0"]
+
+[[record.version_needs]]
+soname = "libaio.so.1t64"
+versions = ["LIBAIO_0.1", "LIBAIO_0.4"]
+
+[[record.version_needs]]
+soname = "libasound.so.2"
+versions = ["ALSA_0.9", "ALSA_0.9.0rc4"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libpng16.so.16"
+versions = ["PNG16_0"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.28", "GLIBC_2.30", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.version_needs]]
+soname = "libfdt.so.1"
+versions = ["LIBFDT_1.2"]
+
+[[record.version_needs]]
+soname = "libspice-server.so.1"
+versions = ["SPICE_SERVER_0.10.0", "SPICE_SERVER_0.10.1", "SPICE_SERVER_0.10.2", "SPICE_SERVER_0.10.3", "SPICE_SERVER_0.11.2", "SPICE_SERVER_0.12.2", "SPICE_SERVER_0.12.4", "SPICE_SERVER_0.12.5", "SPICE_SERVER_0.14.2", "SPICE_SERVER_0.6.0", "SPICE_SERVER_0.8.1", "SPICE_SERVER_0.8.2", "SPICE_SERVER_0.8.3"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
