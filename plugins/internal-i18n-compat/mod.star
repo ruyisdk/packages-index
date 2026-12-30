@@ -9,12 +9,15 @@ def _ruyi_has_i18n():  # -> bool
 
 _has_i18n = _ruyi_has_i18n()
 
-# msgs: dict[str, dict[str, str]]
-# this is a simplification (ignores the version marker) but already enough
-if _has_i18n:
-    _msgs = {}
-else:
-    _msgs = RUYI.load_toml("messages.toml")
+def _init_msgs():
+    # msgs: dict[str, dict[str, str]]
+    # this is a simplification (ignores the version marker) but already enough
+    if _has_i18n:
+        return {}
+    return RUYI.load_toml("messages.toml")
+
+
+_msgs = _init_msgs()
 
 
 # def msg(msgid: str) -> str

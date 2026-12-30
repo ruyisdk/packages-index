@@ -27,12 +27,16 @@ def _init_profiles(profiles, generic, emulator_presets):
     return res
 
 
-_trivial_rv32_profiles = RUYI.load_toml("trivial-riscv32-profiles.toml")["profiles"]
-_trivial_rv32_profiles = {x["id"]: x for x in _trivial_rv32_profiles}
+_trivial_rv32_profiles = {
+    x["id"]: x
+    for x in RUYI.load_toml("trivial-riscv32-profiles.toml")["profiles"]
+}
 _generic_rv32_profile = _trivial_rv32_profiles["generic-rv32gc"]
 
-_trivial_rv64_profiles = RUYI.load_toml("trivial-riscv64-profiles.toml")["profiles"]
-_trivial_rv64_profiles = {x["id"]: x for x in _trivial_rv64_profiles}
+_trivial_rv64_profiles = {
+    x["id"]: x
+    for x in RUYI.load_toml("trivial-riscv64-profiles.toml")["profiles"]
+}
 _generic_rv64_profile = _trivial_rv64_profiles["generic"]
 
 _mcpu_map = RUYI.load_toml("mcpu-quirks.toml")
