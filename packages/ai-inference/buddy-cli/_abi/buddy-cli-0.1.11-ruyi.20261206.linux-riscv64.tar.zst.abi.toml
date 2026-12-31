@@ -1,0 +1,57 @@
+[summary]
+e_machines = [243]
+needed = ["libc.so.6", "libgcc_s.so.1", "libm.so.6", "libstdc++.so.6"]
+elf_count = 1
+file_count = 1
+excluded_count = 0
+
+[summary.well_known_maxima]
+CXXABI = "1.3.15"
+GCC = "3.0"
+GLIBC = "2.38"
+GLIBCXX = "3.4.32"
+
+[summary.parsed_attrs_rollup]
+243 = {isa_strings = ["rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0"]}
+
+[[summary.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[summary.version_needs]]
+soname = "libgcc_s.so.1"
+versions = ["GCC_3.0"]
+
+[[summary.version_needs]]
+soname = "libstdc++.so.6"
+versions = ["CXXABI_1.3", "CXXABI_1.3.13", "CXXABI_1.3.15", "CXXABI_1.3.3", "CXXABI_1.3.5", "CXXABI_1.3.9", "GLIBCXX_3.4", "GLIBCXX_3.4.11", "GLIBCXX_3.4.14", "GLIBCXX_3.4.18", "GLIBCXX_3.4.20", "GLIBCXX_3.4.21", "GLIBCXX_3.4.26", "GLIBCXX_3.4.29", "GLIBCXX_3.4.32", "GLIBCXX_3.4.9"]
+
+[[record]]
+paths = ["buddy-cli-0.1.11-ruyi.20261206/bin/buddy-cli"]
+sha256 = "b53222a056bf5b2635455083c999a133fb3289862501d8af9a537706af618fae"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libstdc++.so.6", "libm.so.6", "libgcc_s.so.1", "libc.so.6"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.version_needs]]
+soname = "libgcc_s.so.1"
+versions = ["GCC_3.0"]
+
+[[record.version_needs]]
+soname = "libstdc++.so.6"
+versions = ["CXXABI_1.3", "CXXABI_1.3.13", "CXXABI_1.3.15", "CXXABI_1.3.3", "CXXABI_1.3.5", "CXXABI_1.3.9", "GLIBCXX_3.4", "GLIBCXX_3.4.11", "GLIBCXX_3.4.14", "GLIBCXX_3.4.18", "GLIBCXX_3.4.20", "GLIBCXX_3.4.21", "GLIBCXX_3.4.26", "GLIBCXX_3.4.29", "GLIBCXX_3.4.32", "GLIBCXX_3.4.9"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
