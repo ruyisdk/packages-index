@@ -1,0 +1,1166 @@
+[summary]
+e_machines = [243]
+needed = ["ld-linux-riscv64-lp64d.so.1", "libc.so.6", "libgcc_s.so.1", "libm.so.6", "libstdc++.so.6"]
+elf_count = 41
+file_count = 1450
+excluded_count = 3108
+
+[summary.well_known_maxima]
+CXXABI = "1.3.13"
+GCC = "4.3.0"
+GLIBC = "2.38"
+GLIBCXX = "3.4.30"
+
+[summary.parsed_attrs_rollup]
+243 = {isa_strings = ["rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0"]}
+
+[[summary.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[summary.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[summary.version_needs]]
+soname = "libgcc_s.so.1"
+versions = ["GCC_3.0", "GCC_3.3", "GCC_3.4", "GCC_4.2.0", "GCC_4.3.0"]
+
+[[summary.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[summary.version_needs]]
+soname = "libstdc++.so.6"
+versions = ["CXXABI_1.3", "CXXABI_1.3.11", "CXXABI_1.3.13", "CXXABI_1.3.2", "CXXABI_1.3.3", "CXXABI_1.3.5", "CXXABI_1.3.8", "CXXABI_1.3.9", "GLIBCXX_3.4", "GLIBCXX_3.4.11", "GLIBCXX_3.4.14", "GLIBCXX_3.4.15", "GLIBCXX_3.4.17", "GLIBCXX_3.4.18", "GLIBCXX_3.4.19", "GLIBCXX_3.4.20", "GLIBCXX_3.4.21", "GLIBCXX_3.4.22", "GLIBCXX_3.4.29", "GLIBCXX_3.4.30", "GLIBCXX_3.4.9"]
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-strip"]
+sha256 = "0ceb9408a20cc1e141781c4d4b171adb4d5cbaa610a457118f796156dd925f90"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-objdump"]
+sha256 = "0e607f41d9ba3c07084b5a3582f5dff5bb309af4239c4520a7d69d8b8a26c0d0"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/cc1"]
+sha256 = "0fd90e97e6a1db4e49364ba1a238a13220d7fcf524cf1234d6122dee55e36eac"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/lto-wrapper"]
+sha256 = "14966cb6048e1ebc6adbcc0a48da9e15ca0d6d3bbc3a12cb8881c309ba065b40"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gdb"]
+sha256 = "16466fce4dec9c1acc45ee7f3df2b95bff70767a944bfebe62c1d9aa0baf3f47"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libstdc++.so.6", "libm.so.6", "libgcc_s.so.1", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libstdc++.so.6"
+versions = ["CXXABI_1.3", "CXXABI_1.3.11", "CXXABI_1.3.13", "CXXABI_1.3.2", "CXXABI_1.3.3", "CXXABI_1.3.5", "CXXABI_1.3.8", "GLIBCXX_3.4", "GLIBCXX_3.4.11", "GLIBCXX_3.4.14", "GLIBCXX_3.4.15", "GLIBCXX_3.4.17", "GLIBCXX_3.4.18", "GLIBCXX_3.4.19", "GLIBCXX_3.4.20", "GLIBCXX_3.4.21", "GLIBCXX_3.4.22", "GLIBCXX_3.4.29", "GLIBCXX_3.4.30", "GLIBCXX_3.4.9"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.version_needs]]
+soname = "libgcc_s.so.1"
+versions = ["GCC_3.0", "GCC_3.3", "GCC_3.4", "GCC_4.2.0", "GCC_4.3.0"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gcov-dump"]
+sha256 = "1b761ed473fc03ae9d1a95972c8a0c7b74faa373fb113daea0ec5737f70e540f"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gcov-tool"]
+sha256 = "20b39300ab40788d760e9b2572650d7b9fa1b0127f5b2520b2bf8caf1f684107"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gcc-nm"]
+sha256 = "235311324b347ee337059d6ae33e1415b478939aee66199abd9ceed6571537fd"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-c++"]
+sha256 = "25c6b8df0b1049e84aebd3807aeaccf1eca47f728377a09b7b029fc5d0549e6b"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-as"]
+sha256 = "32166ab803c9cedfe1daabf9644ce233d15decb0f12f198e1f5718ae873f56c7"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-addr2line"]
+sha256 = "33b930238157c27009d47e276ffe230682c30817a8ac939b4de6ccec17f39b5b"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-size"]
+sha256 = "35c47edf931905d4217a974ddafdb7961717556c33380031b708e7d541a83937"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gcc-ar"]
+sha256 = "47d8ccb13dea46bf3f2316a8903e26d05257eff99af5724e6dae76445cc11164"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-lto-dump"]
+sha256 = "49e50d71bb7b4df791b7087ca65b40da214c813cfd6e1449b60f8bfef409c923"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-ranlib"]
+sha256 = "4bb33178aa3afa7d6cf1693e73519c50953958c27a81b7c46658a58b50e6117f"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/collect2"]
+sha256 = "4e845f9a439e7c1e92e12f903f79407b4dd8ca5173d628f94b2a0245bcee7118"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/cc1plus"]
+sha256 = "5c89b68d2b50c54db3796270c0e66da5e327332a95b20a0ad18a17b004f415a0"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gprof"]
+sha256 = "6486fb193ed166e23f891351db05e767c8cb5ead23bac8a2e94b182c2a598392"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-ar"]
+sha256 = "650125c1f382a5ce123189ed8f6a3f43ad81ae22ca2410a8d1d26c63dd3985be"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-cpp"]
+sha256 = "76be86969b6eea2926f5f64d233ece840dfbff72c18a5e7680cf25ce26d823ff"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/f951"]
+sha256 = "7b12b92c23ec1f2c46d254007ac505f69ea89df9906984085c781b1b72c46273"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gcc"]
+sha256 = "7b3ba2859d3b6a67f2cc778da5d7e65b6bca0909935aecd7fac4632859b1aa00"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/cc1obj"]
+sha256 = "7c1c9de0b5bcfff88f340175d2a846c4aa8fd4a04df1a4ef5ac937896f40c9db"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/g++-mapper-server"]
+sha256 = "8db52d314b5bb86548db6b8404d2f288ff5c310a090fa9ee7cde24a9ed2fe450"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-ld"]
+sha256 = "9f9cc92f85592d2593d6150f4bbfa1a2a908ea65bd5385ac4d3e7627c4cdf2e4"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/install-tools/fixincl"]
+sha256 = "a0bb74fba8eeecc11b62ba77ddfbde33f851b51eb43e74e8f27fa337a8cf008f"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-nm"]
+sha256 = "b87dabfb770cb840d7d6fa58a5a85757f650187e5d4b9d9be4ae11b7f54d7d11"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gcov"]
+sha256 = "bad935aebb4dc31afb46a51ba3a95310415189d617146403ecfeea7e288e9020"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gfortran"]
+sha256 = "bc2f4d4956340ba70165d021caa93b40715e7d1d90dc542f0e9b828a7d5ee910"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/lto1"]
+sha256 = "bc5ad0d31f814e2455266ad0993ef97aa910f9403a58df7f12a0a7ca9604fafb"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/lib/bfd-plugins/libdep.so"]
+sha256 = "bd9db6a6e3c73d2a3f470d94f77f7aae565734f6e52e02037c76047c076e026e"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = "libdep.so"
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-objcopy"]
+sha256 = "bde30423b6be1215a0f8090c0f6216baa8d34ccd109ad005e26f23ff3c86f5fb"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/plugin/gengtype"]
+sha256 = "ce70fc1afb9c7c4b248832335420262bb7f506eb28c4ec40d1c4c3aebb15d0c4"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-elfedit"]
+sha256 = "d11216d2b810d416f0fdbcf2329e4e07359ebc8f13586b03e402bc92da8be1de"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-c++filt"]
+sha256 = "d679ff05e91a7387f4cbedaf9a34987f69366ae58c80b01063915f54dc2e4546"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/lib/libcc1.so.0.0.0"]
+sha256 = "e94ef23fdc693d7ed57244fe00084b37f3d4a0767feec3dd7f012329c1f9e8ff"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = "libcc1.so.0"
+needed = ["libstdc++.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1", "libgcc_s.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "libgcc_s.so.1"
+versions = ["GCC_3.0"]
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libstdc++.so.6"
+versions = ["CXXABI_1.3", "CXXABI_1.3.8", "CXXABI_1.3.9", "GLIBCXX_3.4", "GLIBCXX_3.4.20", "GLIBCXX_3.4.21", "GLIBCXX_3.4.9"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-strings"]
+sha256 = "ebf850d4366d8c42744548545c3b5d575d1ac309b48ff038d2d58e32c97b14d0"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-readelf"]
+sha256 = "f3710e3cdb784d7b894ce34e936a7404a88cf61c9f71f8754e5df5edc0d5a19b"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/cc1objplus"]
+sha256 = "f716239dc6645698e40ffe2a70b5ec0da9d704a8cfd133bd6a5c916f249a5670"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014c00000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c3170300008010a0b"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/bin/riscv64-unknown-linux-gnu-gcc-ranlib"]
+sha256 = "fc5cc77aaa1241875edadf135454b0a11473b38c729e8608d30b6b77e2840ba2"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-riscv64-lp64d.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
+
+[[record]]
+paths = ["gnu-upstream-20261231.linux-riscv64/libexec/gcc/riscv64-unknown-linux-gnu/16.2.0/liblto_plugin.so"]
+sha256 = "fede3cd4c0b3ad17e8c3aac45bf3fd06a3992afd1949959c4391eaa9561cf794"
+e_machine = 243
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = "liblto_plugin.so"
+needed = ["libc.so.6", "ld-linux-riscv64-lp64d.so.1"]
+parsed_attrs = {isa = "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0", stack_align = 16}
+
+[[record.version_needs]]
+soname = "ld-linux-riscv64-lp64d.so.1"
+versions = ["GLIBC_2.27"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.38"]
+
+[[record.elf_attributes]]
+vendor = "riscv"
+data_hex = "014800000004100572763634693270315f6d3270305f613270315f663270325f643270325f633270305f7a696373723270305f7a6966656e6365693270305f7a6d6d756c31703000"
+truncated = false
