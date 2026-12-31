@@ -1,0 +1,976 @@
+[summary]
+e_machines = [183]
+needed = ["ld-linux-aarch64.so.1", "libc.so.6", "libgcc_s.so.1", "libm.so.6", "libstdc++.so.6"]
+elf_count = 43
+file_count = 2180
+excluded_count = 5477
+
+[summary.well_known_maxima]
+CXXABI = "1.3.9"
+GCC = "3.0"
+GLIBC = "2.38"
+GLIBCXX = "3.4.21"
+
+[summary.parsed_attrs_rollup]
+183 = {bti = false, pac = false}
+
+[[summary.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[summary.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.27", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[summary.version_needs]]
+soname = "libgcc_s.so.1"
+versions = ["GCC_3.0"]
+
+[[summary.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.17"]
+
+[[summary.version_needs]]
+soname = "libstdc++.so.6"
+versions = ["CXXABI_1.3", "CXXABI_1.3.8", "CXXABI_1.3.9", "GLIBCXX_3.4", "GLIBCXX_3.4.20", "GLIBCXX_3.4.21", "GLIBCXX_3.4.9"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-readelf"]
+sha256 = "0221b725afe6be56109544a476411748905d64f7cecb1410b8fe3fc2d7f89880"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gfortran"]
+sha256 = "0921a035a7cbbecd9abb1378c5941ca4e27cf7d2a62a8ef6fe7312c2eeefb1f6"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gcc"]
+sha256 = "1010f325eacff0e991deab9f8c85ee0f474503496cb745d0ff99c9d5aca461b5"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-ar"]
+sha256 = "17a4750b50c91cbe4da85fe5d7f896e2c4e98fbee20b0cbc7400701ab46850d7"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-objcopy"]
+sha256 = "2cf33d09720af88e255f743c0c58e3e5e6be04f4e40ac17ca292e126d55518c8"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gdb"]
+sha256 = "317e398a30744eaefb19f2b1af41a4db878b8b69018db990610e0b19b902a364"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = false
+soname = ""
+needed = []
+parsed_attrs = {bti = false, pac = false}
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/lto1"]
+sha256 = "36e2e74a8f90ed9303734e6c189d26548261352b6a17b45b3545d1308f3325a9"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/lib/libcc1.so.0.0.0"]
+sha256 = "38523357ad73694a84cf5b1876bb71ac9311002603f6fd3a8a47ce24a11f8f32"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = "libcc1.so.0"
+needed = ["libstdc++.so.6", "libc.so.6", "ld-linux-aarch64.so.1", "libgcc_s.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "libgcc_s.so.1"
+versions = ["GCC_3.0"]
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libstdc++.so.6"
+versions = ["CXXABI_1.3", "CXXABI_1.3.8", "CXXABI_1.3.9", "GLIBCXX_3.4", "GLIBCXX_3.4.20", "GLIBCXX_3.4.21", "GLIBCXX_3.4.9"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gcov-dump"]
+sha256 = "46a8523df724748982077d2ebce0d1d0acf082aba2867f0a60a290951c404b76"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-c++filt"]
+sha256 = "4d22544c93f13cd72a1e4a37ce979c3c1af05fbce32be71243ac19677ee41159"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/cc1"]
+sha256 = "533e431c4b8278ed135ea47fbdab65dc26352d93cec568b144785324897653e1"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-strings"]
+sha256 = "53b1b7404d0260cc91cea07795b725e441bfb489f8b2810232021ea5480836ac"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-size"]
+sha256 = "5492107a8c97ed68c8d3365b8b4f8fab9c8c0635614ae93581c6f619f9f8bf81"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-ranlib"]
+sha256 = "56b49637cc499166a2a981e0561273d68a4a35f7ce725dacb6174b2ff31b7537"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-elfedit"]
+sha256 = "5eac949990cecd0b02df0d94a2b949a29b1cc0bec2b0d1acb28292b77058c7be"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/cc1objplus"]
+sha256 = "61e3444e62daceff6c1ec5416f755078d02d748e07601f3f55841027f8b5a49c"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/lib/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/plugin/libcc1plugin.so.0.0.0"]
+sha256 = "6e9ba8cc34612cc316d5ffb7e8541ae6baea26fb0779e57d08e857df8b1884d1"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = "libcc1plugin.so.0"
+needed = ["libstdc++.so.6", "libc.so.6", "ld-linux-aarch64.so.1", "libgcc_s.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "libgcc_s.so.1"
+versions = ["GCC_3.0"]
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.38"]
+
+[[record.version_needs]]
+soname = "libstdc++.so.6"
+versions = ["CXXABI_1.3", "CXXABI_1.3.8", "CXXABI_1.3.9", "GLIBCXX_3.4"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gcc-ranlib"]
+sha256 = "7492a99a20cc66a04ade55b8ae08e6bdaa284553ed24c9666fccecb248ada5bd"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/g++-mapper-server"]
+sha256 = "79c9ac38e5ad5f6539ef505be856c411ad9e9464e59810032e99d6576bb3dc2f"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-objdump"]
+sha256 = "7a89e59b0dca4c78618fa5403f5a02b2e39b63e233ad9ab4e6989b259255f738"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-lto-dump"]
+sha256 = "7edb3f40fd78d22b214d807794bad2557da08a36cea874ddb533c76e9dec4596"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-addr2line"]
+sha256 = "7f74d378887e707bf8685d839e2cc75c754b4b30333ebc269737d7217ad08fdf"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/cc1plus"]
+sha256 = "81accba71da67351a5c08972a9b81bb654e4b282f364fd16e56e86133f342215"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/cc1obj"]
+sha256 = "8930f7fe56ee24c77e0299b742be5a2e33e8ca569ffcbe92376dbe7b54692cbc"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/lib/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/plugin/libcp1plugin.so.0.0.0"]
+sha256 = "8d4481b28e5c2a29acb4b1613f6f724fe9e07bad44e7984a64797dc1fcade4f0"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = "libcp1plugin.so.0"
+needed = ["libstdc++.so.6", "libc.so.6", "ld-linux-aarch64.so.1", "libgcc_s.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "libgcc_s.so.1"
+versions = ["GCC_3.0"]
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.38"]
+
+[[record.version_needs]]
+soname = "libstdc++.so.6"
+versions = ["CXXABI_1.3", "CXXABI_1.3.8", "CXXABI_1.3.9", "GLIBCXX_3.4"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/lib/bfd-plugins/libdep.so"]
+sha256 = "917f067dce363cb088477564422ac0699246006146e2ea02630570bad5c6337a"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = "libdep.so"
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gprof"]
+sha256 = "91ea4e4fc3dcc46c2125aeab48634765947ce2ce7e76b13b6da8613c410f4943"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gcov-tool"]
+sha256 = "9298af6b8827501f12468728b4b89de93898a40b4e12f56e85da6fd080869cfd"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-strip"]
+sha256 = "93cf513309f7510bf500ffacab7287b8508a44e898f6dfc15c741d9100ff1c17"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/collect2"]
+sha256 = "a0e665feccde26753fd7671a79bbd59dce379a62738f569fadbfeb2404887511"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-ld"]
+sha256 = "b071e5adc602ed98d370fe49bb78789fece6cee75fb751d92fcfcf608be4b2a9"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.27", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/liblto_plugin.so"]
+sha256 = "b564ba2cfcfd513545212e4f065499906ead26df24f35a2acda6e68d93ebfe9a"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+soname = "liblto_plugin.so"
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/install-tools/fixincl"]
+sha256 = "b6d4c19cbdaf17e920b2c3ee653d434c95b189aab89329d34428cabb074357a3"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gcc-ar"]
+sha256 = "c739e6d252a7d6e886b5b30907b770418b38e3218787a0a56059f3abfa445189"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-as"]
+sha256 = "cb0d722436008f8a94b1a7b1dd16f6f10d24a473a96fc6ab41862995572739fb"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/plugin/gengtype"]
+sha256 = "d34857532665b7b2f7c74867baea17f485d31075fa54be3dfa5d26a4bd4e64cb"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-nm"]
+sha256 = "d5286e9bce2d96fcaf0e5c3e41dd8919587688d58f5019f28690c6900d78b850"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "dyn"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-cpp"]
+sha256 = "d7fd3de24617cc91697e0f208565322007e63700535c89e1fd8cb0b48abff205"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gcov"]
+sha256 = "e51502c53e8f2dcb142530cbddf7221f792b7691532dead32072b9fc0ee3bd46"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/lto-wrapper"]
+sha256 = "f1e530479e39a1cad77baeb15aad766093b2821df3421d17d969fe26a6d1ccf3"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-gcc-nm"]
+sha256 = "f4660eccec580b85292c2bababd4d6705ff25735f017aa515a317c15f73d75fd"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.33", "GLIBC_2.34"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/bin/riscv64-ruyisdk-linux-gnu-c++"]
+sha256 = "f78c4c87158a3828655898518fcc46d1e9a12ab3f148e7881723c379d49d5c59"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
+
+[[record]]
+paths = ["gnu-ruyisdk-20261229.linux-aarch64/libexec/gcc/riscv64-ruyisdk-linux-gnu/16.2.1/f951"]
+sha256 = "ffde6ea6dd19b13772cac4a4edb9013fb31e5a14c60a5c23cf7e62e6b3ef8b58"
+e_machine = 183
+elf_class = 64
+endianness = "little"
+elf_type = "exec"
+is_dynamic = true
+interpreter = "/lib/ld-linux-aarch64.so.1"
+soname = ""
+needed = ["libm.so.6", "libc.so.6", "ld-linux-aarch64.so.1"]
+parsed_attrs = {bti = false, pac = false}
+
+[[record.version_needs]]
+soname = "ld-linux-aarch64.so.1"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libm.so.6"
+versions = ["GLIBC_2.17"]
+
+[[record.version_needs]]
+soname = "libc.so.6"
+versions = ["GLIBC_2.17", "GLIBC_2.25", "GLIBC_2.32", "GLIBC_2.33", "GLIBC_2.34", "GLIBC_2.35", "GLIBC_2.36", "GLIBC_2.38"]
